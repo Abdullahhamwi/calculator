@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="hesap-makinesi">
+      <input type="text" id="ekran" readonly placeholder="0" />
+      <div class="butonlar">
+        <button class="islem-butonu" onclick="ekraniTemizle()">C</button>
+        <button class="islem-butonu" onclick="tekTekSil()">⌫</button>
+        <button class="islem-butonu" onclick="ekranaEkle('÷')">÷</button>
+        <button class="islem-butonu" onclick="ekranaEkle('x')">x</button>
+        <button onclick="ekranaEkle('7')">7</button>
+        <button onclick="ekranaEkle('8')">8</button>
+        <button onclick="ekranaEkle('9')">9</button>
+        <button class="islem-butonu" onclick="ekranaEkle('-')">-</button>
+        <button onclick="ekranaEkle('4')">4</button>
+        <button onclick="ekranaEkle('5')">5</button>
+        <button onclick="ekranaEkle('6')">6</button>
+        <button class="islem-butonu" onclick="ekranaEkle('+')">+</button>
+        <button onclick="ekranaEkle('1')">1</button>
+        <button onclick="ekranaEkle('2')">2</button>
+        <button onclick="ekranaEkle('3')">3</button>
+        <button class="esittir-butonu" onclick="hesapla()">=</button>
+        <button class="sifir-butonu" onclick="ekranaEkle('0')">0</button>
+        <button onclick="ekranaEkle('.')">.</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
